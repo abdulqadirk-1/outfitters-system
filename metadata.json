@@ -1,0 +1,6 @@
+{
+  "name": "OUTFITTERS",
+  "description": "Style Beyond Trends. A modern luxury fashion storefront featuring minimalist menswear, womenswear, kids collections, and refined essentials in black, white, and beige.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
